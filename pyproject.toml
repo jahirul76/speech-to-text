@@ -1,0 +1,10 @@
+[project]
+name = "speech-to-text"
+version = "0.1.0"
+description = "A simple speech to text recognition app, using google speech recognition service."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pyaudio>=0.2.14",
+    "speechrecognition>=3.14.5",
+]
