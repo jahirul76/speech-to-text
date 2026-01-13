@@ -2,7 +2,7 @@ import speech_recognition as sr
 import pyaudio
 
 def main():
-    print("Hello from speech-recognition!")
+    print("Hello from speech-to-text!")
     
     init_rec = sr.Recognizer()
 
